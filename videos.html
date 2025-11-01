@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Football Edits | All Videos</title>
+  <style>
+    body {
+      background: #0d0d0d;
+      color: #f5f5f5;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      color: #00ff88;
+      margin-bottom: 30px;
+    }
+    .video-gallery { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+      gap: 20px; 
+      margin-bottom: 30px;
+    }
+    video { 
+      width: 100%; 
+      aspect-ratio: 1/1; /* makes videos square */
+      border-radius: 12px; 
+      object-fit: cover; 
+    }
+    .btn {
+      display: inline-block;
+      background: #00ff88;
+      color: #0d0d0d;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #00cc6f;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Football Video Clips for You</h1>
+
+  <div class="video-gallery">
+    <video controls>
+      <source src="03.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <video controls>
+      <source src="04.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <video controls>
+      <source src="05.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <!-- Add more videos here -->
+  </div>
+
+  <!-- Back to Home Button -->
+  <a href="op.html" class="btn">Back to Home</a>
+
+</body>
+</html>
